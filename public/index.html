@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recount · invoice photo in, checked data out</title>
+  <meta name="description" content="An AI invoice reader that checks its own work. A vision model reads the invoice, plain code adds up every line, checks tax and dates, and a second model reads it again. Anything that doesn't match goes to a human.">
+  <meta property="og:title" content="Recount · invoice photo in, checked data out">
+  <meta property="og:description" content="A vision model reads the invoice. Code checks the maths. Anything that doesn't add up goes to a human. Try it on a sample.">
+  <meta property="og:image" content="https://invoices.abdullahmalik.work/og.png">
+  <meta property="og:url" content="https://invoices.abdullahmalik.work">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>try { if (localStorage.getItem('rc-theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch (e) {} document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500..700&family=Hanken+Grotesk:wght@400..700&family=Fragment+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#try">Skip to the demo</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#top" aria-label="Recount home">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path class="lg-p" d="M7 3h18v26l-3-2-3 2-3-2-3 2-3-2-3 2z"/><path class="lg-l" d="M11 10h10M11 14.5h10M11 19h6"/><circle class="lg-c" cx="22.5" cy="21.5" r="5.5"/><path class="lg-k" d="m20.3 21.6 1.5 1.5 2.9-3"/></svg>
+        <span>Recount</span>
+      </a>
+      <nav class="links" aria-label="Sections">
+        <a href="#try">Try it</a>
+        <a href="#how">How it decides</a>
+        <a href="#results">Test results</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-r">
+        <a class="icon-btn" href="https://github.com/MalikAbdullahhh/invoice-reader" target="_blank" rel="noopener" aria-label="Source code on GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to dark theme"><svg class="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <a class="btn btn-ink sm" href="#hire">Automate your invoices</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dot"></span>Vision model + plain-code checks · tested on 25 invoices</p>
+          <h1>Invoice photo in.<br><span class="u">Checked</span> data out.</h1>
+          <p class="lead">An AI reads the invoice into clean data. Then ordinary code adds up every line, checks the tax and the dates, and a second AI reads it again. If anything doesn't match, a person looks at it before it reaches your books.</p>
+          <div class="cta-row">
+            <a class="btn btn-brand" href="#try">Read a sample invoice</a>
+            <a class="btn btn-ghost" href="#results">See the test results</a>
+          </div>
+        </div>
+        <div class="hero-stats" aria-label="Test results">
+          <div class="stat big"><b id="sSlip">0</b><span>wrong values auto-approved, in <i id="sReads">75</i> test reads</span></div>
+          <div class="stat"><b id="sCaught">10/10</b><span>invoices with a planted mistake sent to a human</span></div>
+          <div class="stat"><b id="sAuto">—</b><span>clean invoices approved with no human</span></div>
+          <div class="stat"><b id="sMs">—</b><span>median time per invoice, two reads in parallel</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRY -->
+    <section class="sec" id="try">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><p class="eyebrow">Try it</p><h2>Read an invoice.</h2></div>
+          <p class="sec-sub">Pick one of the 25 made-up test invoices (some have a planted mistake), switch to the rough phone photos, or drop your own. Your photo is read and thrown away.</p>
+        </div>
+        <div class="samples" id="samples" role="list" aria-label="Sample invoices"></div>
+        <div class="desk">
+          <div class="scan panel" id="scan">
+            <div class="drop" id="drop">
+              <input type="file" id="file" accept="image/png,image/jpeg,image/webp" hidden>
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h14l10 10v26H14z"/><path d="M28 6v10h10M20 26h12M20 32h12M20 20h4"/></svg>
+              <b>Drop an invoice photo here</b>
+              <span>or <button type="button" id="pickBtn">choose a file</button> · PNG, JPG, WebP</span>
+            </div>
+            <figure class="paper" id="paper" hidden><img id="paperImg" alt="The invoice being read"><i class="beam" id="beam"></i></figure>
+          </div>
+          <div class="out panel" id="out">
+            <div class="verdict idle" id="verdict"><span class="v-ic"></span><div><b id="vTitle">Waiting for an invoice</b><small id="vSub">Pick a sample above. It takes about <span class="msHint">8</span> seconds: two models read it at the same time.</small></div></div>
+            <div class="tabs" role="tablist" id="tabs">
+              <button role="tab" aria-selected="true" data-t="fields">Fields</button>
+              <button role="tab" aria-selected="false" data-t="checks">Checks <i id="chkCount"></i></button>
+              <button role="tab" aria-selected="false" data-t="json">JSON</button>
+            </div>
+            <div class="tab-body" id="tabBody"><p class="empty">The extracted fields show up here, each marked with how sure the system is. You can edit any number and the checks re-run.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="sec alt" id="how">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><p class="eyebrow">How it decides</p><h2>The AI reads. Code decides.</h2></div>
+          <p class="sec-sub">A vision model is good at reading and bad at arithmetic it can't see. So it's told to copy numbers exactly, even wrong ones, and plain code does the checking.</p>
+        </div>
+        <ol class="flow">
+          <li class="step"><span class="n">1</span><h3>Read</h3><p>Llama 4 Scout turns the image into JSON: vendor, number, dates, lines, tax, total. It must copy what's printed, never fix it.</p><code>"total": 28160.36</code></li>
+          <li class="step"><span class="n">2</span><h3>Read again</h3><p>Mistral Small 3.1 reads the same image separately. If the two disagree on any number, date or invoice number, a human looks.</p><code>Scout 28,160.36 · Mistral 28,160.36</code></li>
+          <li class="step"><span class="n">3</span><h3>Check</h3><p>Six checks in plain code: required fields, every line's quantity × price, lines vs subtotal, the total, the tax rate, and the dates.</p><code>23,852 + 4,293.36 + 15 = 28,160.36</code></li>
+          <li class="step end"><span class="n">4</span><h3>Decide</h3><p>All checks pass and both reads agree: approved. Anything else: sent to a person, with the reason written out.</p><code class="ok">approved · 6/6 checks</code></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="sec" id="results">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><p class="eyebrow">Test results</p><h2>25 invoices, read 3 times each.</h2></div>
+          <p class="sec-sub" id="resSub">Made-up invoices in 5 layouts and 6 currencies. 8 are photographed at an angle. 10 have one mistake planted in them, like a line that doesn't add up.</p>
+        </div>
+        <div class="res">
+          <div class="panel setups" id="setups"></div>
+          <div class="panel grid-wrap">
+            <div class="gh"><b>Every read, live setup</b><span>click one</span></div>
+            <div class="igrid" id="igrid"></div>
+            <div class="legend"><span><i class="lg ok"></i>Approved, all correct</span><span><i class="lg hum"></i>Sent to a human</span><span><i class="lg bad"></i>Approved with a wrong value</span><span><i class="ring"></i>has a planted mistake</span></div>
+            <p class="gnote" id="gnote">Hover or tap a square.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="sec alt" id="faq">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="eyebrow">FAQ</p>
+          <h2>Fair questions.</h2>
+          <p class="sec-sub">The code, the 25 test invoices and every model reply are on GitHub.</p>
+        </div>
+        <div class="faq">
+          <details open><summary>Why not let the AI check the maths?</summary><p>Because it doesn't need to. Adding up lines is exactly what ordinary code does perfectly. The model is only asked to copy what it sees. If it misreads a number, the arithmetic usually stops adding up, and that is caught.</p></details>
+          <details><summary>Why read it twice with two different models?</summary><p>Some misreads still add up: a wrong invoice number or date breaks no arithmetic. A second model reading separately rarely makes the same mistake, so disagreement is a cheap signal to ask a human.</p></details>
+          <details><summary>What happens to my photo?</summary><p>It is sent to the two models, the result comes back to your browser, and that's it. The image and the extracted text are not stored. Only whether it was approved, which checks failed, and how long it took are logged.</p></details>
+          <details><summary>Are the test invoices real?</summary><p>No. All 25 are generated by a script in the repo, with made-up businesses and a "sample invoice" line on every page, so there is no customer data anywhere. The script also records exactly what is printed, which is what the reads are graded against.</p></details>
+          <details><summary>What can't it do?</summary><p>It hasn't been tested on multi-page invoices, Urdu or Arabic text, or very blurry photos. A clean invoice with a wrong vendor name would pass the checks if both models misread it the same way. That's the case a human spot-check is for.</p></details>
+          <details><summary>Can it put the data into my accounting software?</summary><p>This demo stops at checked JSON. Sending approved invoices to QuickBooks, Xero, Zoho Books or a Google Sheet, and the rest to a review queue, is the next step and is a normal integration.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- HIRE -->
+    <section class="sec" id="hire">
+      <div class="wrap">
+        <div class="hire">
+          <div>
+            <p class="eyebrow light">Work with me</p>
+            <h2>Typing invoices into a spreadsheet?</h2>
+            <p>I'm Abdullah, a frontend developer in Lahore who builds AI tools. I'll set this up on your invoices, test it on a sample of your real ones before it goes live, and connect it to where the data needs to go.</p>
+            <div class="cta-row">
+              <a class="btn btn-brand" href="https://abdullahmalik.work" target="_blank" rel="noopener">abdullahmalik.work</a>
+              <a class="btn btn-line" href="https://www.linkedin.com/in/abdullahmalik7" target="_blank" rel="noopener">Message me on LinkedIn</a>
+            </div>
+          </div>
+          <ul class="hire-list">
+            <li><b>Your invoices, tested</b><span>the same checks, run on a sample of yours first</span></li>
+            <li><b>A human queue</b><span>anything that doesn't add up waits for a person</span></li>
+            <li><b>Your software</b><span>approved data straight into your books or sheet</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <span>Built by <a href="https://abdullahmalik.work" target="_blank" rel="noopener">Abdullah Malik</a> · Lahore</span>
+      <span><a href="https://github.com/MalikAbdullahhh/invoice-reader" target="_blank" rel="noopener">Source &amp; test set on GitHub</a> · Runs on Cloudflare Workers AI</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

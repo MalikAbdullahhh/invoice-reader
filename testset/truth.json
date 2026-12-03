@@ -1,0 +1,1024 @@
+[
+ {
+  "id": "inv-01",
+  "vendor": "Quickfix AC Services",
+  "invoice_number": "962",
+  "issue_date": "2026-11-28",
+  "due_date": "2026-12-05",
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Capacitor replacement",
+    "qty": 2,
+    "unit_price": 1800.0,
+    "amount": 3600
+   },
+   {
+    "description": "Gas refill R410",
+    "qty": 1,
+    "unit_price": 6500.0,
+    "amount": 6500
+   },
+   {
+    "description": "Visit charges",
+    "qty": 1,
+    "unit_price": 1000.0,
+    "amount": 1000
+   }
+  ],
+  "subtotal": null,
+  "discount": 0.0,
+  "tax_rate": null,
+  "tax": 0.0,
+  "shipping": 0.0,
+  "total": 11100.0,
+  "template": "hand",
+  "photo": true,
+  "planted": null,
+  "image": "inv-01.jpg"
+ },
+ {
+  "id": "inv-02",
+  "vendor": "Thistle & Pine Design",
+  "invoice_number": "INV-2026-0775",
+  "issue_date": "2026-10-12",
+  "due_date": "2026-10-19",
+  "currency": "GBP",
+  "lines": [
+   {
+    "description": "Logo concepts",
+    "qty": 3,
+    "unit_price": 450.0,
+    "amount": 1350
+   },
+   {
+    "description": "Photo retouching, per image",
+    "qty": 1,
+    "unit_price": 18.0,
+    "amount": 18
+   },
+   {
+    "description": "Social media templates",
+    "qty": 12,
+    "unit_price": 35.0,
+    "amount": 420
+   },
+   {
+    "description": "Project management",
+    "qty": 1,
+    "unit_price": 55.0,
+    "amount": 55
+   },
+   {
+    "description": "Brand guideline document",
+    "qty": 1,
+    "unit_price": 900.0,
+    "amount": 900
+   }
+  ],
+  "subtotal": 2743,
+  "discount": 0.0,
+  "tax_rate": 20,
+  "tax": 548.6,
+  "shipping": 0.0,
+  "total": 3291.6,
+  "template": "minimal",
+  "photo": false,
+  "planted": null,
+  "image": "inv-02.png"
+ },
+ {
+  "id": "inv-03",
+  "vendor": "Halcyon Cloud Hosting",
+  "invoice_number": "INV-2026-0803",
+  "issue_date": "2026-10-21",
+  "due_date": "2026-10-28",
+  "currency": "USD",
+  "lines": [
+   {
+    "description": "SSL certificate (1 yr)",
+    "qty": 5,
+    "unit_price": 79.0,
+    "amount": 395
+   },
+   {
+    "description": "Extra IPv4 address",
+    "qty": 1,
+    "unit_price": 4.5,
+    "amount": 4.5
+   },
+   {
+    "description": "Managed backups",
+    "qty": 1,
+    "unit_price": 12.0,
+    "amount": 12
+   },
+   {
+    "description": "VPS 4 vCPU / 8 GB, monthly",
+    "qty": 25,
+    "unit_price": 48.0,
+    "amount": 1200
+   },
+   {
+    "description": "Support hours",
+    "qty": 1,
+    "unit_price": 65.0,
+    "amount": 65
+   }
+  ],
+  "subtotal": 1676.5,
+  "discount": 0.0,
+  "tax_rate": null,
+  "tax": 0.0,
+  "shipping": 0.0,
+  "total": 1676.5,
+  "template": "minimal",
+  "photo": true,
+  "planted": null,
+  "image": "inv-03.jpg"
+ },
+ {
+  "id": "inv-04",
+  "vendor": "Sandgrain Interiors LLC",
+  "invoice_number": "INV-2026-0756",
+  "issue_date": "2026-09-08",
+  "due_date": "2026-09-22",
+  "currency": "AED",
+  "lines": [
+   {
+    "description": "Paint, per litre",
+    "qty": 4,
+    "unit_price": 38.0,
+    "amount": 152
+   },
+   {
+    "description": "Linen curtains, per panel",
+    "qty": 1,
+    "unit_price": 420.0,
+    "amount": 420
+   }
+  ],
+  "subtotal": 572,
+  "discount": 28.6,
+  "tax_rate": 5,
+  "tax": 30.89,
+  "shipping": 0.0,
+  "total": 574.29,
+  "template": "classic",
+  "photo": false,
+  "planted": {
+   "kind": "tax",
+   "detail": "5% of 543.4 is 27.17, tax printed as 30.89"
+  },
+  "image": "inv-04.png"
+ },
+ {
+  "id": "inv-05",
+  "vendor": "Rangrez Tailoring",
+  "invoice_number": "139",
+  "issue_date": "2026-11-15",
+  "due_date": "2026-12-15",
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Alteration",
+    "qty": 2,
+    "unit_price": 600.0,
+    "amount": 1200
+   },
+   {
+    "description": "Waistcoat stitching",
+    "qty": 1,
+    "unit_price": 3500.0,
+    "amount": 3500
+   }
+  ],
+  "subtotal": null,
+  "discount": 0.0,
+  "tax_rate": null,
+  "tax": 0.0,
+  "shipping": 0.0,
+  "total": 4800.0,
+  "template": "hand",
+  "photo": true,
+  "planted": {
+   "kind": "total",
+   "detail": "subtotal - discount + tax + shipping = 4700.0, total printed as 4800.0"
+  },
+  "image": "inv-05.jpg"
+ },
+ {
+  "id": "inv-06",
+  "vendor": "Sandgrain Interiors LLC",
+  "invoice_number": "INV-2026-0544",
+  "issue_date": "2026-11-04",
+  "due_date": "2026-11-19",
+  "currency": "AED",
+  "lines": [
+   {
+    "description": "Paint, per litre",
+    "qty": 10,
+    "unit_price": 38.0,
+    "amount": 380
+   },
+   {
+    "description": "Wall shelf install",
+    "qty": 1,
+    "unit_price": 275.0,
+    "amount": 275
+   },
+   {
+    "description": "Labour, per hour",
+    "qty": 1,
+    "unit_price": 120.0,
+    "amount": 120
+   }
+  ],
+  "subtotal": 775,
+  "discount": 38.75,
+  "tax_rate": 5,
+  "tax": 41.49,
+  "shipping": 0.0,
+  "total": 777.74,
+  "template": "classic",
+  "photo": false,
+  "planted": {
+   "kind": "tax",
+   "detail": "5% of 736.25 is 36.81, tax printed as 41.49"
+  },
+  "image": "inv-06.png"
+ },
+ {
+  "id": "inv-07",
+  "vendor": "Oasis Peak Logistics",
+  "invoice_number": "INV-2026-0945",
+  "issue_date": "2026-10-06",
+  "due_date": "2026-10-01",
+  "currency": "SAR",
+  "lines": [
+   {
+    "description": "Packing materials",
+    "qty": 2,
+    "unit_price": 47.5,
+    "amount": 95.0
+   },
+   {
+    "description": "Warehouse storage, per day",
+    "qty": 10,
+    "unit_price": 85.0,
+    "amount": 850
+   },
+   {
+    "description": "Riyadh to Jeddah freight, pallet",
+    "qty": 2,
+    "unit_price": 640.0,
+    "amount": 1280
+   }
+  ],
+  "subtotal": 2225.0,
+  "discount": 0.0,
+  "tax_rate": 15,
+  "tax": 333.75,
+  "shipping": 0.0,
+  "total": 2558.75,
+  "template": "modern",
+  "photo": false,
+  "planted": {
+   "kind": "due_before_issue",
+   "detail": "due 2026-10-01 is before issue 2026-10-06"
+  },
+  "image": "inv-07.png"
+ },
+ {
+  "id": "inv-08",
+  "vendor": "Chai Corner Cafe",
+  "invoice_number": "R-19988",
+  "issue_date": "2026-09-28",
+  "due_date": null,
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Mineral water",
+    "qty": 12,
+    "unit_price": 90.0,
+    "amount": 1080
+   },
+   {
+    "description": "Fresh lime",
+    "qty": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "description": "Doodh patti",
+    "qty": 3,
+    "unit_price": 120.0,
+    "amount": 360
+   }
+  ],
+  "subtotal": 1620,
+  "discount": 0.0,
+  "tax_rate": 16,
+  "tax": 259.2,
+  "shipping": 0.0,
+  "total": 1879.2,
+  "template": "receipt",
+  "photo": true,
+  "planted": null,
+  "image": "inv-08.jpg"
+ },
+ {
+  "id": "inv-09",
+  "vendor": "Quickfix AC Services",
+  "invoice_number": "784",
+  "issue_date": "2026-10-18",
+  "due_date": "2026-10-25",
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Visit charges",
+    "qty": 1,
+    "unit_price": 1000.0,
+    "amount": 1000
+   },
+   {
+    "description": "AC general service",
+    "qty": 3,
+    "unit_price": 3500.0,
+    "amount": 10500
+   },
+   {
+    "description": "Gas refill R410",
+    "qty": 2,
+    "unit_price": 6500.0,
+    "amount": 13000
+   }
+  ],
+  "subtotal": null,
+  "discount": 0.0,
+  "tax_rate": null,
+  "tax": 0.0,
+  "shipping": 0.0,
+  "total": 24500.0,
+  "template": "hand",
+  "photo": false,
+  "planted": null,
+  "image": "inv-09.png"
+ },
+ {
+  "id": "inv-10",
+  "vendor": "Halcyon Cloud Hosting",
+  "invoice_number": "INV-2026-0166",
+  "issue_date": "2026-11-12",
+  "due_date": "2026-12-12",
+  "currency": "USD",
+  "lines": [
+   {
+    "description": "VPS 4 vCPU / 8 GB, monthly",
+    "qty": 1,
+    "unit_price": 48.0,
+    "amount": 48
+   },
+   {
+    "description": "Support hours",
+    "qty": 25,
+    "unit_price": 65.0,
+    "amount": 1635
+   },
+   {
+    "description": "SSL certificate (1 yr)",
+    "qty": 5,
+    "unit_price": 79.0,
+    "amount": 395
+   },
+   {
+    "description": "Managed backups",
+    "qty": 25,
+    "unit_price": 12.0,
+    "amount": 300
+   }
+  ],
+  "subtotal": 2378,
+  "discount": 118.4,
+  "tax_rate": null,
+  "tax": 0.0,
+  "shipping": 0.0,
+  "total": 2259.6,
+  "template": "minimal",
+  "photo": true,
+  "planted": {
+   "kind": "line_math",
+   "detail": "Support hours: 25 x 65.0 printed as 1635"
+  },
+  "image": "inv-10.jpg"
+ },
+ {
+  "id": "inv-11",
+  "vendor": "Chai Corner Cafe",
+  "invoice_number": "R-60624",
+  "issue_date": "2026-11-01",
+  "due_date": null,
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Chicken sandwich",
+    "qty": 2,
+    "unit_price": 450.0,
+    "amount": 900
+   },
+   {
+    "description": "Doodh patti",
+    "qty": 3,
+    "unit_price": 120.0,
+    "amount": 360
+   },
+   {
+    "description": "Club sandwich",
+    "qty": 3,
+    "unit_price": 690.0,
+    "amount": 2070
+   },
+   {
+    "description": "Fresh lime",
+    "qty": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "description": "Mineral water",
+    "qty": 1,
+    "unit_price": 90.0,
+    "amount": 90
+   }
+  ],
+  "subtotal": 3600,
+  "discount": 0.0,
+  "tax_rate": 16,
+  "tax": 576.0,
+  "shipping": 0.0,
+  "total": 4176.0,
+  "template": "receipt",
+  "photo": false,
+  "planted": null,
+  "image": "inv-11.png"
+ },
+ {
+  "id": "inv-12",
+  "vendor": "Thistle & Pine Design",
+  "invoice_number": "INV-2026-0592",
+  "issue_date": "2026-11-20",
+  "due_date": "2026-12-04",
+  "currency": "GBP",
+  "lines": [
+   {
+    "description": "Project management",
+    "qty": 25,
+    "unit_price": 55.0,
+    "amount": 1375
+   },
+   {
+    "description": "Brand guideline document",
+    "qty": 3,
+    "unit_price": 900.0,
+    "amount": 2700
+   },
+   {
+    "description": "Logo concepts",
+    "qty": 1,
+    "unit_price": 450.0,
+    "amount": 450
+   }
+  ],
+  "subtotal": 4534.0,
+  "discount": 0.0,
+  "tax_rate": 20,
+  "tax": 906.8,
+  "shipping": 0.0,
+  "total": 5440.8,
+  "template": "minimal",
+  "photo": true,
+  "planted": {
+   "kind": "subtotal",
+   "detail": "lines add up to 4525, subtotal printed as 4534.0"
+  },
+  "image": "inv-12.jpg"
+ },
+ {
+  "id": "inv-13",
+  "vendor": "Feldmark Studio GmbH",
+  "invoice_number": "INV-2026-0290",
+  "issue_date": "2026-11-10",
+  "due_date": "2026-11-17",
+  "currency": "EUR",
+  "lines": [
+   {
+    "description": "Studiomiete pro Stunde",
+    "qty": 3,
+    "unit_price": 75.0,
+    "amount": 225
+   },
+   {
+    "description": "Bildbearbeitung pro Bild",
+    "qty": 1,
+    "unit_price": 14.5,
+    "amount": 14.5
+   },
+   {
+    "description": "Fotoshooting, halber Tag",
+    "qty": 1,
+    "unit_price": 680.0,
+    "amount": 680
+   }
+  ],
+  "subtotal": 939.5,
+  "discount": 0.0,
+  "tax_rate": 19,
+  "tax": 178.5,
+  "shipping": 0.0,
+  "total": 1118.0,
+  "template": "classic",
+  "photo": false,
+  "planted": {
+   "kind": "subtotal",
+   "detail": "lines add up to 919.5, subtotal printed as 939.5"
+  },
+  "image": "inv-13.png"
+ },
+ {
+  "id": "inv-14",
+  "vendor": "Feldmark Studio GmbH",
+  "invoice_number": "INV-2026-0256",
+  "issue_date": "2026-10-03",
+  "due_date": "2026-10-10",
+  "currency": "EUR",
+  "lines": [
+   {
+    "description": "Anfahrt",
+    "qty": 10,
+    "unit_price": 45.0,
+    "amount": 450
+   },
+   {
+    "description": "Bildbearbeitung pro Bild",
+    "qty": 1,
+    "unit_price": 14.5,
+    "amount": 14.5
+   },
+   {
+    "description": "Nutzungsrechte Web",
+    "qty": 1,
+    "unit_price": 300.0,
+    "amount": 300
+   }
+  ],
+  "subtotal": 764.5,
+  "discount": 0.0,
+  "tax_rate": 19,
+  "tax": 145.25,
+  "shipping": 0.0,
+  "total": 909.75,
+  "template": "classic",
+  "photo": false,
+  "planted": null,
+  "image": "inv-14.png"
+ },
+ {
+  "id": "inv-15",
+  "vendor": "Oasis Peak Logistics",
+  "invoice_number": "INV-2026-0462",
+  "issue_date": "2026-09-20",
+  "due_date": "2026-10-20",
+  "currency": "SAR",
+  "lines": [
+   {
+    "description": "Warehouse storage, per day",
+    "qty": 5,
+    "unit_price": 85.0,
+    "amount": 425
+   },
+   {
+    "description": "Packing materials",
+    "qty": 1,
+    "unit_price": 47.5,
+    "amount": 47.5
+   },
+   {
+    "description": "Riyadh to Jeddah freight, pallet",
+    "qty": 2,
+    "unit_price": 640.0,
+    "amount": 1280
+   }
+  ],
+  "subtotal": 1752.5,
+  "discount": 0.0,
+  "tax_rate": 15,
+  "tax": 262.88,
+  "shipping": 0.0,
+  "total": 2015.38,
+  "template": "modern",
+  "photo": false,
+  "planted": null,
+  "image": "inv-15.png"
+ },
+ {
+  "id": "inv-16",
+  "vendor": "Rangrez Tailoring",
+  "invoice_number": "316",
+  "issue_date": "2026-10-26",
+  "due_date": "2026-11-02",
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Piping and buttons",
+    "qty": 1,
+    "unit_price": 450.0,
+    "amount": 450
+   },
+   {
+    "description": "Shalwar kameez stitching",
+    "qty": 1,
+    "unit_price": 2200.0,
+    "amount": 2200
+   },
+   {
+    "description": "Waistcoat stitching",
+    "qty": 1,
+    "unit_price": 3500.0,
+    "amount": 3500
+   }
+  ],
+  "subtotal": null,
+  "discount": 0.0,
+  "tax_rate": null,
+  "tax": 0.0,
+  "shipping": 0.0,
+  "total": 6150.0,
+  "template": "hand",
+  "photo": true,
+  "planted": null,
+  "image": "inv-16.jpg"
+ },
+ {
+  "id": "inv-17",
+  "vendor": "Lantern Street Print House",
+  "invoice_number": "INV-2026-0867",
+  "issue_date": "2026-10-02",
+  "due_date": "2026-11-01",
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Roll-up banner 2x6 ft",
+    "qty": 1,
+    "unit_price": 6500.0,
+    "amount": 6500
+   },
+   {
+    "description": "Business cards, 500 pcs",
+    "qty": 1,
+    "unit_price": 4200.0,
+    "amount": 4200
+   },
+   {
+    "description": "Design revision",
+    "qty": 2,
+    "unit_price": 2500.0,
+    "amount": 5000
+   },
+   {
+    "description": "A4 flyers, full colour",
+    "qty": 3,
+    "unit_price": 38.0,
+    "amount": 114
+   },
+   {
+    "description": "Letterhead, 1000 sheets",
+    "qty": 1,
+    "unit_price": 9800.0,
+    "amount": 9800
+   }
+  ],
+  "subtotal": 25614,
+  "discount": 1280.7,
+  "tax_rate": 18,
+  "tax": 4379.99,
+  "shipping": 0.0,
+  "total": 28803.29,
+  "template": "modern",
+  "photo": true,
+  "planted": {
+   "kind": "total",
+   "detail": "subtotal - discount + tax + shipping = 28713.29, total printed as 28803.29"
+  },
+  "image": "inv-17.jpg"
+ },
+ {
+  "id": "inv-18",
+  "vendor": "Lantern Street Print House",
+  "invoice_number": "INV-2026-0942",
+  "issue_date": "2026-10-27",
+  "due_date": "2026-11-03",
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Business cards, 500 pcs",
+    "qty": 1,
+    "unit_price": 4200.0,
+    "amount": 4200
+   },
+   {
+    "description": "A4 flyers, full colour",
+    "qty": 4,
+    "unit_price": 38.0,
+    "amount": 152
+   },
+   {
+    "description": "Roll-up banner 2x6 ft",
+    "qty": 3,
+    "unit_price": 6500.0,
+    "amount": 19500
+   }
+  ],
+  "subtotal": 23852,
+  "discount": 0.0,
+  "tax_rate": 18,
+  "tax": 4293.36,
+  "shipping": 15.0,
+  "total": 28160.36,
+  "template": "modern",
+  "photo": false,
+  "planted": null,
+  "image": "inv-18.png"
+ },
+ {
+  "id": "inv-19",
+  "vendor": "Feldmark Studio GmbH",
+  "invoice_number": "INV-2026-0806",
+  "issue_date": "2026-10-10",
+  "due_date": "2026-11-09",
+  "currency": "EUR",
+  "lines": [
+   {
+    "description": "Anfahrt",
+    "qty": 25,
+    "unit_price": 45.0,
+    "amount": 1125
+   },
+   {
+    "description": "Fotoshooting, halber Tag",
+    "qty": 1,
+    "unit_price": 680.0,
+    "amount": 680
+   },
+   {
+    "description": "Nutzungsrechte Web",
+    "qty": 2,
+    "unit_price": 300.0,
+    "amount": 600
+   }
+  ],
+  "subtotal": 2405,
+  "discount": 120.25,
+  "tax_rate": 19,
+  "tax": 434.1,
+  "shipping": 0.0,
+  "total": 2718.85,
+  "template": "classic",
+  "photo": false,
+  "planted": null,
+  "image": "inv-19.png"
+ },
+ {
+  "id": "inv-20",
+  "vendor": "Chai Corner Cafe",
+  "invoice_number": "R-92372",
+  "issue_date": "2026-10-03",
+  "due_date": null,
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Club sandwich",
+    "qty": 1,
+    "unit_price": 690.0,
+    "amount": 690
+   },
+   {
+    "description": "Doodh patti",
+    "qty": 1,
+    "unit_price": 120.0,
+    "amount": 120
+   },
+   {
+    "description": "Samosa (2)",
+    "qty": 2,
+    "unit_price": 160.0,
+    "amount": 320
+   }
+  ],
+  "subtotal": 1130,
+  "discount": 0.0,
+  "tax_rate": 16,
+  "tax": 180.8,
+  "shipping": 0.0,
+  "total": 1310.8,
+  "template": "receipt",
+  "photo": false,
+  "planted": null,
+  "image": "inv-20.png"
+ },
+ {
+  "id": "inv-21",
+  "vendor": "Sandgrain Interiors LLC",
+  "invoice_number": "INV-2026-0585",
+  "issue_date": "2026-10-10",
+  "due_date": "2026-10-24",
+  "currency": "AED",
+  "lines": [
+   {
+    "description": "Labour, per hour",
+    "qty": 1,
+    "unit_price": 120.0,
+    "amount": 120
+   },
+   {
+    "description": "Paint, per litre",
+    "qty": 5,
+    "unit_price": 38.0,
+    "amount": 190
+   },
+   {
+    "description": "Site measurement visit",
+    "qty": 2,
+    "unit_price": 350.0,
+    "amount": 700
+   },
+   {
+    "description": "Wall shelf install",
+    "qty": 1,
+    "unit_price": 275.0,
+    "amount": 275
+   }
+  ],
+  "subtotal": 1285,
+  "discount": 0.0,
+  "tax_rate": 5,
+  "tax": 64.25,
+  "shipping": 0.0,
+  "total": 1349.25,
+  "template": "classic",
+  "photo": false,
+  "planted": null,
+  "image": "inv-21.png"
+ },
+ {
+  "id": "inv-22",
+  "vendor": "Oasis Peak Logistics",
+  "invoice_number": "INV-2026-0210",
+  "issue_date": "2026-09-11",
+  "due_date": "2026-10-11",
+  "currency": "SAR",
+  "lines": [
+   {
+    "description": "Warehouse storage, per day",
+    "qty": 10,
+    "unit_price": 85.0,
+    "amount": 850
+   },
+   {
+    "description": "Riyadh to Jeddah freight, pallet",
+    "qty": 1,
+    "unit_price": 640.0,
+    "amount": 640
+   }
+  ],
+  "subtotal": 1490,
+  "discount": 0.0,
+  "tax_rate": 15,
+  "tax": 223.5,
+  "shipping": 0.0,
+  "total": 1713.5,
+  "template": "modern",
+  "photo": false,
+  "planted": null,
+  "image": "inv-22.png"
+ },
+ {
+  "id": "inv-23",
+  "vendor": "Halcyon Cloud Hosting",
+  "invoice_number": null,
+  "issue_date": "2026-10-25",
+  "due_date": "2026-11-08",
+  "currency": "USD",
+  "lines": [
+   {
+    "description": "Extra IPv4 address",
+    "qty": 5,
+    "unit_price": 4.5,
+    "amount": 22.5
+   },
+   {
+    "description": "Managed backups",
+    "qty": 10,
+    "unit_price": 12.0,
+    "amount": 120
+   }
+  ],
+  "subtotal": 142.5,
+  "discount": 0.0,
+  "tax_rate": null,
+  "tax": 0.0,
+  "shipping": 0.0,
+  "total": 142.5,
+  "template": "minimal",
+  "photo": false,
+  "planted": {
+   "kind": "missing_number",
+   "detail": "no invoice number printed"
+  },
+  "image": "inv-23.png"
+ },
+ {
+  "id": "inv-24",
+  "vendor": "Thistle & Pine Design",
+  "invoice_number": "INV-2026-0824",
+  "issue_date": "2026-10-12",
+  "due_date": "2026-10-19",
+  "currency": "GBP",
+  "lines": [
+   {
+    "description": "Logo concepts",
+    "qty": 3,
+    "unit_price": 450.0,
+    "amount": 1350
+   },
+   {
+    "description": "Project management",
+    "qty": 1,
+    "unit_price": 55.0,
+    "amount": 55
+   },
+   {
+    "description": "Brand guideline document",
+    "qty": 1,
+    "unit_price": 900.0,
+    "amount": 1900
+   },
+   {
+    "description": "Photo retouching, per image",
+    "qty": 3,
+    "unit_price": 18.0,
+    "amount": 54
+   },
+   {
+    "description": "Social media templates",
+    "qty": 1,
+    "unit_price": 35.0,
+    "amount": 35
+   }
+  ],
+  "subtotal": 3394,
+  "discount": 119.7,
+  "tax_rate": 20,
+  "tax": 654.86,
+  "shipping": 0.0,
+  "total": 3929.16,
+  "template": "minimal",
+  "photo": false,
+  "planted": {
+   "kind": "line_math",
+   "detail": "Brand guideline document: 1 x 900.0 printed as 1900"
+  },
+  "image": "inv-24.png"
+ },
+ {
+  "id": "inv-25",
+  "vendor": "Lantern Street Print House",
+  "invoice_number": "INV-2026-0778",
+  "issue_date": "2026-11-07",
+  "due_date": "2026-11-22",
+  "currency": "PKR",
+  "lines": [
+   {
+    "description": "Roll-up banner 2x6 ft",
+    "qty": 3,
+    "unit_price": 6500.0,
+    "amount": 19500
+   },
+   {
+    "description": "Letterhead, 1000 sheets",
+    "qty": 2,
+    "unit_price": 9800.0,
+    "amount": 19600
+   }
+  ],
+  "subtotal": 39100,
+  "discount": 0.0,
+  "tax_rate": 18,
+  "tax": 7038.0,
+  "shipping": 0.0,
+  "total": 46138.0,
+  "template": "modern",
+  "photo": false,
+  "planted": null,
+  "image": "inv-25.png"
+ }
+]

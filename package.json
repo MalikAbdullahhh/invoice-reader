@@ -1,0 +1,20 @@
+{
+  "name": "invoice-reader",
+  "version": "1.0.0",
+  "description": "Invoice photo in, checked JSON out. A vision model reads; plain code checks the arithmetic and dates; anything that doesn't add up goes to a human.",
+  "scripts": {
+    "testset": "python3 scripts/gen_invoices.py",
+    "eval": "node scripts/eval.mjs",
+    "typecheck": "tsc -p .",
+    "deploy": "tsc -p . && wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "author": "Abdullah Malik (https://abdullahmalik.work)",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "typescript": "^7.0.2"
+  }
+}

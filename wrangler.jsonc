@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "invoice-reader",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "observability": { "enabled": true },
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "ai": { "binding": "AI" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "invoice-reader", "database_id": "a10f65ab-d182-4a73-a39e-ea54ca95cbed" }
+  ],
+  "ratelimits": [{ "name": "RL", "namespace_id": "4311", "simple": { "limit": 6, "period": 60 } }],
+  "vars": { "DAILY_CAP": "60" },
+  "routes": [{ "pattern": "invoices.abdullahmalik.work", "custom_domain": true }]
+}
