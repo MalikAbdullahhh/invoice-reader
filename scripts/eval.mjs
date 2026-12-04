@@ -9,12 +9,20 @@ const key = process.env.EVAL_KEY || readFileSync(new URL('.dev.vars', root), 'ut
 const truth = JSON.parse(readFileSync(new URL('testset/truth.json', root), 'utf8'))
 mkdirSync(new URL('results/runs/', root), { recursive: true })
 
+// a flaky home connection shouldn't end a run: retry network errors (not HTTP errors) for up to ~3 minutes
+async function netFetch(url, opts) {
+  for (let i = 0; ; i++) {
+    try { return await fetch(url, { ...opts, signal: AbortSignal.timeout(120_000) }) }
+    catch (e) { if (i >= 8) throw e; console.error(`  network: ${e.cause?.code ?? e.message}, retrying`); await new Promise((s) => setTimeout(s, 5000 * (i + 1))) }
+  }
+}
+
 async function readOne(t) {
   const file = set === 'rough' ? `rough/${t.id}.jpg` : t.image
   const f = new URL(`testset/images/${file}`, root)
   const image = `data:image/${file.endsWith('.jpg') ? 'jpeg' : 'png'};base64,` + readFileSync(f).toString('base64')
   for (let attempt = 1; attempt <= 3; attempt++) {
-    const res = await fetch(`${base}/api/read`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-eval-key': key }, body: JSON.stringify({ image, models: ['scout', 'mistral'] }) })
+    const res = await netFetch(`${base}/api/read`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-eval-key': key }, body: JSON.stringify({ image, models: ['scout', 'mistral'] }) })
     const r = await res.json().catch(() => ({ error: `HTTP ${res.status}` }))
     if (res.ok) return { id: t.id, scout: r.invoice, mistral: r.second, ms: r.ms, raw: r.raw }
     if (attempt === 3) return { id: t.id, error: r.error ?? `HTTP ${res.status}`, raw: r.raw }

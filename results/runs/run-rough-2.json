@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03T18:09:13.894Z",
- "base": "http://localhost:8791",
+ "at": "2026-12-04T19:03:28.393Z",
+ "base": "https://invoices.abdullahmalik.work",
  "set": "rough",
  "rows": [
   {
@@ -1685,7 +1685,93 @@
   },
   {
    "id": "inv-21",
-   "error": "HTTP 503"
+   "scout": {
+    "vendor": "Sandgrain Interiors LLC",
+    "invoice_number": "INV: 20206-0385",
+    "issue_date": "2020-10-30",
+    "due_date": "2020-10-24",
+    "currency": "AED",
+    "lines": [
+     {
+      "description": "Labour per hour",
+      "qty": 1,
+      "unit_price": 190,
+      "amount": 190
+     },
+     {
+      "description": "Pipes gas line",
+      "qty": 1,
+      "unit_price": 200,
+      "amount": 200
+     },
+     {
+      "description": "Site maintenance visit",
+      "qty": 3,
+      "unit_price": 20,
+      "amount": 60
+     },
+     {
+      "description": "Wall drill service",
+      "qty": 1,
+      "unit_price": 273,
+      "amount": 273
+     }
+    ],
+    "subtotal": 723,
+    "discount": null,
+    "tax_rate": 5,
+    "tax": 84.25,
+    "shipping": null,
+    "total": 1349.25
+   },
+   "mistral": {
+    "vendor": "Sandgrain Interiors LLC",
+    "invoice_number": "ENV-2026-0345",
+    "issue_date": "10-Oct-2026",
+    "due_date": "14-Oct-2026",
+    "currency": "AED",
+    "lines": [
+     {
+      "description": "Laminate per linear",
+      "qty": 1,
+      "unit_price": 190,
+      "amount": 190
+     },
+     {
+      "description": "Paint per litre",
+      "qty": 3,
+      "unit_price": 28,
+      "amount": 84
+     },
+     {
+      "description": "Site measurement visit",
+      "qty": 2,
+      "unit_price": 150,
+      "amount": 300
+     },
+     {
+      "description": "Wall skirting install",
+      "qty": 1,
+      "unit_price": 850,
+      "amount": 700
+     }
+    ],
+    "subtotal": 1284,
+    "discount": null,
+    "tax_rate": 9,
+    "tax": 84.25,
+    "shipping": null,
+    "total": 1349.25
+   },
+   "ms": {
+    "first": 8870,
+    "second": 5397,
+    "total": 8870
+   },
+   "raw": {
+    "first": "```\n{\n  \"vendor\": \"Sandgrain Interiors LLC\",\n  \"invoice_number\": \"INV: 20206-0385\",\n  \"issue_date\": \"2020-10-30\",\n  \"due_date\": \"2020-10-24\",\n  \"currency\": \"AED\",\n  \"lines\": [\n    {\"description\": \"Labour per hour\", \"qty\": 1, \"unit_price\": 190, \"amount\": 190},\n    {\"description\": \"Pipes gas line\", \"qty\": 1, \"unit_price\": 200, \"amount\": 200},\n    {\"description\": \"Site maintenance visit\", \"qty\": 3, \"unit_price\": 20, \"amount\": 60},\n    {\"description\": \"Wall drill service\", \"qty\": 1, \"unit_price\": 273, \"amount\": 273}\n  ],\n  \"subtotal\": 723,\n  \"discount\": null,\n  \"tax_rate\": 5,\n  \"tax\": 84.25,\n  \"shipping\": null,\n  \"total\": 1349.25\n}\n```",
+    "second": "```json\n{\n  \"vendor\": \"Sandgrain Interiors LLC\",\n  \"invoice_number\": \"ENV-2026-0345\",\n  \"issue_date\": \"10-Oct-2026\",\n  \"due_date\": \"14-Oct-2026\",\n  \"currency\": \"AED\",\n  \"lines\": [\n    { \"description\": \"Laminate per linear\", \"qty\": 1, \"unit_price\": 190.00, \"amount\": 190.00 },\n    { \"description\": \"Paint per litre\", \"qty\": 3, \"unit_price\": 28.00, \"amount\": 84.00 },\n    { \"description\": \"Site measurement visit\", \"qty\": 2, \"unit_price\": 150.00, \"amount\": 300.00 },\n    { \"description\": \"Wall skirting install\", \"qty\": 1, \"unit_price\": 850.00, \"amount\": 700.00 }\n  ],\n  \"subtotal\": 1284.00,\n  \"discount\": null,\n  \"tax_rate\": 9,\n  \"tax\": 84.25,\n  \"shipping\": null,\n  \"total\": 1349.25\n}\n```"
+   }
   },
   {
    "id": "inv-22",
@@ -1821,7 +1907,105 @@
   },
   {
    "id": "inv-24",
-   "error": "HTTP 503"
+   "scout": {
+    "vendor": "Thistle & Pine Design",
+    "invoice_number": "INV-2026-0824",
+    "issue_date": "2026-10-12",
+    "due_date": "2026-10-19",
+    "currency": "GBP",
+    "lines": [
+     {
+      "description": "Logo concepts",
+      "qty": 3,
+      "unit_price": 450,
+      "amount": 1350
+     },
+     {
+      "description": "Project management",
+      "qty": 1,
+      "unit_price": 55,
+      "amount": 55
+     },
+     {
+      "description": "Brand guideline document",
+      "qty": 1,
+      "unit_price": 900,
+      "amount": 900
+     },
+     {
+      "description": "Photo retouching, per image",
+      "qty": 3,
+      "unit_price": 18,
+      "amount": 54
+     },
+     {
+      "description": "Social media templates",
+      "qty": 1,
+      "unit_price": 35,
+      "amount": 35
+     }
+    ],
+    "subtotal": 3394,
+    "discount": 169.7,
+    "tax_rate": 20,
+    "tax": 654.86,
+    "shipping": null,
+    "total": 3929.16
+   },
+   "mistral": {
+    "vendor": "Thistle & Pine Design",
+    "invoice_number": "INV-2026-0824",
+    "issue_date": "2026-10-12",
+    "due_date": "2026-10-19",
+    "currency": "GBP",
+    "lines": [
+     {
+      "description": "Logo concepts",
+      "qty": 3,
+      "unit_price": 450,
+      "amount": 1350
+     },
+     {
+      "description": "Project management",
+      "qty": 1,
+      "unit_price": 55,
+      "amount": 55
+     },
+     {
+      "description": "Brand guideline document",
+      "qty": 1,
+      "unit_price": 900,
+      "amount": 900
+     },
+     {
+      "description": "Photo retouching, per image",
+      "qty": 3,
+      "unit_price": 18,
+      "amount": 54
+     },
+     {
+      "description": "Social media templates",
+      "qty": 1,
+      "unit_price": 35,
+      "amount": 35
+     }
+    ],
+    "subtotal": 3394,
+    "discount": 119.7,
+    "tax_rate": 20,
+    "tax": 654.86,
+    "shipping": null,
+    "total": 3929.16
+   },
+   "ms": {
+    "first": 9878,
+    "second": 7030,
+    "total": 9878
+   },
+   "raw": {
+    "first": "```\n{\n  \"vendor\": \"Thistle & Pine Design\",\n  \"invoice_number\": \"INV-2026-0824\",\n  \"issue_date\": \"2026-10-12\",\n  \"due_date\": \"2026-10-19\",\n  \"currency\": \"GBP\",\n  \"lines\": [\n    {\"description\": \"Logo concepts\", \"qty\": 3, \"unit_price\": 450, \"amount\": 1350},\n    {\"description\": \"Project management\", \"qty\": 1, \"unit_price\": 55, \"amount\": 55},\n    {\"description\": \"Brand guideline document\", \"qty\": 1, \"unit_price\": 900, \"amount\": 900},\n    {\"description\": \"Photo retouching, per image\", \"qty\": 3, \"unit_price\": 18, \"amount\": 54},\n    {\"description\": \"Social media templates\", \"qty\": 1, \"unit_price\": 35, \"amount\": 35}\n  ],\n  \"subtotal\": 3394,\n  \"discount\": 169.7,\n  \"tax_rate\": 20,\n  \"tax\": 654.86,\n  \"shipping\": null,\n  \"total\": 3929.16\n}\n```",
+    "second": "```json\n{\n  \"vendor\": \"Thistle & Pine Design\",\n  \"invoice_number\": \"INV-2026-0824\",\n  \"issue_date\": \"2026-10-12\",\n  \"due_date\": \"2026-10-19\",\n  \"currency\": \"GBP\",\n  \"lines\": [\n    { \"description\": \"Logo concepts\", \"qty\": 3, \"unit_price\": 450, \"amount\": 1350 },\n    { \"description\": \"Project management\", \"qty\": 1, \"unit_price\": 55, \"amount\": 55 },\n    { \"description\": \"Brand guideline document\", \"qty\": 1, \"unit_price\": 900, \"amount\": 900 },\n    { \"description\": \"Photo retouching, per image\", \"qty\": 3, \"unit_price\": 18, \"amount\": 54 },\n    { \"description\": \"Social media templates\", \"qty\": 1, \"unit_price\": 35, \"amount\": 35 }\n  ],\n  \"subtotal\": 3394,\n  \"discount\": 119.7,\n  \"tax_rate\": 20,\n  \"tax\": 654.86,\n  \"shipping\": null,\n  \"total\": 3929.16\n}\n```"
+   }
   },
   {
    "id": "inv-25",
