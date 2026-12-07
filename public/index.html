@@ -3,13 +3,213 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Recount · invoice photo in, checked data out</title>
-  <meta name="description" content="An AI invoice reader that checks its own work. A vision model reads the invoice, plain code adds up every line, checks tax and dates, and a second model reads it again. Anything that doesn't match goes to a human.">
-  <meta property="og:title" content="Recount · invoice photo in, checked data out">
-  <meta property="og:description" content="A vision model reads the invoice. Code checks the maths. Anything that doesn't add up goes to a human. Try it on a sample.">
+  <title>AI Invoice Reader: Invoice Photo to Checked JSON | Recount</title>
+  <meta name="description" content="Open-source AI invoice reader: extract invoice data to JSON with a vision model, check the maths and dates in code, send what doesn&#x27;t add up to a human.">
+  <meta name="author" content="Abdullah Malik">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="canonical" href="https://invoices.abdullahmalik.work/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Recount">
+  <meta property="og:title" content="Recount: an AI invoice reader that checks its own work">
+  <meta property="og:description" content="A vision model reads the invoice. Code checks the maths. Anything that doesn&#x27;t add up goes to a human. Try it on a sample.">
+  <meta property="og:url" content="https://invoices.abdullahmalik.work/">
   <meta property="og:image" content="https://invoices.abdullahmalik.work/og.png">
-  <meta property="og:url" content="https://invoices.abdullahmalik.work">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Recount: an AI invoice reader that checks its own work">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Recount: an AI invoice reader that checks its own work">
+  <meta name="twitter:description" content="A vision model reads the invoice. Code checks the maths. Anything that doesn&#x27;t add up goes to a human. Try it on a sample.">
+  <meta name="twitter:image" content="https://invoices.abdullahmalik.work/og.png">
+  <link rel="alternate" type="text/markdown" title="llms.txt" href="/llms.txt">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://invoices.abdullahmalik.work/#website",
+   "url": "https://invoices.abdullahmalik.work/",
+   "name": "Recount",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://www.fluxwright.co/#organization"
+   },
+   "author": {
+    "@id": "https://abdullahmalik.work/#person"
+   }
+  },
+  {
+   "@type": [
+    "WebApplication",
+    "SoftwareApplication"
+   ],
+   "@id": "https://invoices.abdullahmalik.work/#app",
+   "name": "Recount",
+   "url": "https://invoices.abdullahmalik.work/",
+   "description": "An open-source AI invoice reader: a vision model extracts invoice data to JSON, plain code checks the maths and dates, a second model reads it again, and anything that doesn't match goes to a human.",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Web",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "isAccessibleForFree": true,
+   "featureList": [
+    "Vision model reads the invoice into JSON (vendor, number, dates, currency, lines, totals, tax)",
+    "Plain-code checks: line maths, subtotal, total, tax rate, dates, required fields",
+    "Second, different model reads the same image; the two reads must agree",
+    "Anything that fails goes to a human with the reason written out",
+    "Edit a value in the demo and the checks re-run in the browser",
+    "Image and extracted text are not stored"
+   ],
+   "keywords": "AI invoice reader, invoice OCR with AI, extract invoice data to JSON, LLM invoice parser, invoice data extraction open source, vision model invoice extraction",
+   "image": "https://invoices.abdullahmalik.work/og.png",
+   "screenshot": "https://invoices.abdullahmalik.work/og.png",
+   "codeRepository": "https://github.com/MalikAbdullahhh/invoice-reader",
+   "license": "https://opensource.org/licenses/MIT",
+   "author": {
+    "@id": "https://abdullahmalik.work/#person"
+   },
+   "creator": {
+    "@id": "https://abdullahmalik.work/#person"
+   },
+   "publisher": {
+    "@id": "https://www.fluxwright.co/#organization"
+   }
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "https://github.com/MalikAbdullahhh/invoice-reader#code",
+   "name": "Recount source code",
+   "codeRepository": "https://github.com/MalikAbdullahhh/invoice-reader",
+   "programmingLanguage": [
+    "TypeScript",
+    "JavaScript"
+   ],
+   "runtimePlatform": "Cloudflare Workers",
+   "license": "https://opensource.org/licenses/MIT",
+   "author": {
+    "@id": "https://abdullahmalik.work/#person"
+   },
+   "targetProduct": {
+    "@id": "https://invoices.abdullahmalik.work/#app"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://abdullahmalik.work/#person",
+   "name": "Abdullah Malik",
+   "url": "https://abdullahmalik.work",
+   "jobTitle": "Full-stack and AI developer",
+   "sameAs": [
+    "https://github.com/MalikAbdullahhh",
+    "https://www.linkedin.com/in/abdullahmalik7/"
+   ],
+   "worksFor": {
+    "@id": "https://www.fluxwright.co/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://www.fluxwright.co/#organization",
+   "name": "Fluxwright",
+   "url": "https://www.fluxwright.co",
+   "alternateName": [
+    "Flux Write",
+    "Flux Wright",
+    "FluxWright"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/company/fluxwright",
+    "https://x.com/fluxwright",
+    "https://github.com/fluxwright",
+    "https://dribbble.com/fluxwright"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://invoices.abdullahmalik.work/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is Recount?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Recount is an AI invoice reader built by Abdullah Malik at Fluxwright. It turns an invoice photo or scan into checked JSON: a vision model (Llama 4 Scout) reads it, plain code checks every line, the totals, the tax rate and the dates, and a second model (Mistral Small 3.1) reads it again. It runs on Cloudflare Workers AI."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you extract invoice data to JSON with an LLM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The vision model is told to copy every field exactly as printed (vendor, invoice number, dates, currency, line items, subtotal, discount, tax, shipping, total), even when the invoice is wrong. The JSON then goes through checks written in plain JavaScript, so a misread number usually stops adding up and gets caught instead of reaching your books."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How accurate is it compared with invoice OCR?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On 25 made-up test invoices, each read 3 times, the live setup (two reads plus checks) approved 0 wrong values and sent every invoice with a planted mistake to a human. On clean images Llama 4 Scout read every field correctly; on rough phone photos most reads got at least one field wrong, which is why the checks and the second read exist."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why not let the AI check the maths?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because it doesn't need to. Adding up lines is exactly what ordinary code does perfectly. The model is only asked to copy what it sees. If it misreads a number, the arithmetic usually stops adding up, and that is caught."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why read it twice with two different models?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some misreads still add up: a wrong invoice number or date breaks no arithmetic. A second model reading separately rarely makes the same mistake, so disagreement is a cheap signal to ask a human."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens to my photo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is sent to the two models, the result comes back to your browser, and that's it. The image and the extracted text are not stored. Only whether it was approved, which checks failed, and how long it took are logged."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are the test invoices real?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. All 25 are generated by a script in the repo, with made-up businesses and a \"sample invoice\" line on every page, so there is no customer data anywhere. The script also records exactly what is printed, which is what the reads are graded against."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can't it do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It hasn't been tested on multi-page invoices, Urdu or Arabic text, or very blurry photos. A clean invoice with a wrong vendor name would pass the checks if both models misread it the same way. That's the case a human spot-check is for."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it put the data into my accounting software?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "This demo stops at checked JSON. Sending approved invoices to QuickBooks, Xero, Zoho Books or a Google Sheet, and the rest to a review queue, is the next step and is a normal integration."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <script>try { if (localStorage.getItem('rc-theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch (e) {} document.documentElement.classList.add('js')</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,9 +247,8 @@
     <section class="hero">
       <div class="wrap hero-in">
         <div class="hero-copy">
-          <p class="kicker"><span class="dot"></span>Vision model + plain-code checks · tested on 25 invoices</p>
-          <h1>Invoice photo in.<br><span class="u">Checked</span> data out.</h1>
-          <p class="lead">An AI reads the invoice into clean data. Then ordinary code adds up every line, checks the tax and the dates, and a second AI reads it again. If anything doesn't match, a person looks at it before it reaches your books.</p>
+          <h1><span class="kicker"><span class="dot"></span>AI invoice reader · vision model + plain-code checks · tested on 25 invoices</span> Invoice photo in.<br><span class="u">Checked</span> data out.</h1>
+          <p class="lead">Recount is an open-source AI invoice reader that extracts invoice data to JSON. An AI reads the invoice into clean data. Then ordinary code adds up every line, checks the tax and the dates, and a second AI reads it again. If anything doesn't match, a person looks at it before it reaches your books.</p>
           <div class="cta-row">
             <a class="btn btn-brand" href="#try">Read a sample invoice</a>
             <a class="btn btn-ghost" href="#results">See the test results</a>
@@ -135,11 +334,14 @@
       <div class="wrap faq-grid">
         <div>
           <p class="eyebrow">FAQ</p>
-          <h2>Fair questions.</h2>
+          <h2>Fair questions about AI invoice extraction.</h2>
           <p class="sec-sub">The code, the 25 test invoices and every model reply are on GitHub.</p>
         </div>
         <div class="faq">
-          <details open><summary>Why not let the AI check the maths?</summary><p>Because it doesn't need to. Adding up lines is exactly what ordinary code does perfectly. The model is only asked to copy what it sees. If it misreads a number, the arithmetic usually stops adding up, and that is caught.</p></details>
+          <details open><summary>What is Recount?</summary><p>Recount is an AI invoice reader built by Abdullah Malik at Fluxwright. It turns an invoice photo or scan into checked JSON: a vision model (Llama 4 Scout) reads it, plain code checks every line, the totals, the tax rate and the dates, and a second model (Mistral Small 3.1) reads it again. It runs on Cloudflare Workers AI.</p></details>
+          <details><summary>How do you extract invoice data to JSON with an LLM?</summary><p>The vision model is told to copy every field exactly as printed (vendor, invoice number, dates, currency, line items, subtotal, discount, tax, shipping, total), even when the invoice is wrong. The JSON then goes through checks written in plain JavaScript, so a misread number usually stops adding up and gets caught instead of reaching your books.</p></details>
+          <details><summary>How accurate is it compared with invoice OCR?</summary><p>On 25 made-up test invoices, each read 3 times, the live setup (two reads plus checks) approved 0 wrong values and sent every invoice with a planted mistake to a human. On clean images Llama 4 Scout read every field correctly; on rough phone photos most reads got at least one field wrong, which is why the checks and the second read exist.</p></details>
+          <details><summary>Why not let the AI check the maths?</summary><p>Because it doesn't need to. Adding up lines is exactly what ordinary code does perfectly. The model is only asked to copy what it sees. If it misreads a number, the arithmetic usually stops adding up, and that is caught.</p></details>
           <details><summary>Why read it twice with two different models?</summary><p>Some misreads still add up: a wrong invoice number or date breaks no arithmetic. A second model reading separately rarely makes the same mistake, so disagreement is a cheap signal to ask a human.</p></details>
           <details><summary>What happens to my photo?</summary><p>It is sent to the two models, the result comes back to your browser, and that's it. The image and the extracted text are not stored. Only whether it was approved, which checks failed, and how long it took are logged.</p></details>
           <details><summary>Are the test invoices real?</summary><p>No. All 25 are generated by a script in the repo, with made-up businesses and a "sample invoice" line on every page, so there is no customer data anywhere. The script also records exactly what is printed, which is what the reads are graded against.</p></details>
@@ -174,8 +376,9 @@
 
   <footer class="foot">
     <div class="wrap foot-in">
-      <span>Built by <a href="https://abdullahmalik.work" target="_blank" rel="noopener">Abdullah Malik</a> · Lahore</span>
+      <span>Built by <a href="https://abdullahmalik.work" target="_blank" rel="noopener">Abdullah Malik</a> at <a href="https://www.fluxwright.co" target="_blank" rel="noopener">Fluxwright</a> · Lahore</span>
       <span><a href="https://github.com/MalikAbdullahhh/invoice-reader" target="_blank" rel="noopener">Source &amp; test set on GitHub</a> · Runs on Cloudflare Workers AI</span>
+      <nav class="more" aria-label="More AI builds"><span>More AI builds:</span> <a href="https://supportbot.abdullahmalik.work" target="_blank" rel="noopener">Grounded (RAG support bot)</a> · <a href="https://leads.abdullahmalik.work" target="_blank" rel="noopener">Nightdesk (AI lead response agent)</a> · <a href="https://sourcecheck.abdullahmalik.work" target="_blank" rel="noopener">Source Check (AI citation checker)</a></nav>
     </div>
   </footer>
   <div class="toast" id="toast" role="status" hidden></div>

@@ -295,3 +295,7 @@ pre.json { margin: 0; font: 400 12.5px/1.6 var(--mono); color: var(--ink-2); whi
   .su .num { font-size: 19px; }
   .igrid { grid-template-columns: 56px repeat(6, minmax(0, 1fr)); }
 }
+
+/* More AI builds (footer) */
+.foot .more { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; }
+.hero h1 .kicker { display: flex; width: fit-content; margin: -22px 0 22px; letter-spacing: normal; line-height: normal; }
